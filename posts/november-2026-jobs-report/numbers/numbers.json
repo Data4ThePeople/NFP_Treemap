@@ -1,0 +1,431 @@
+{
+ "base": "2026-11",
+ "total": -6000,
+ "revisions": {
+  "2026-09": {
+   "before": 60000,
+   "after": 3000
+  },
+  "2026-10": {
+   "before": 165000,
+   "after": 144000
+  }
+ },
+ "revision_combined": -78000,
+ "series_with_nov": 175,
+ "levels": {
+  "0": {
+   "n": 1,
+   "with_data": 1,
+   "up": 0,
+   "down": 1,
+   "flat": 0,
+   "top": [
+    [
+     "Total nonfarm",
+     -6000
+    ]
+   ],
+   "bottom": [
+    [
+     "Total nonfarm",
+     -6000
+    ]
+   ]
+  },
+  "1": {
+   "n": 4,
+   "with_data": 4,
+   "up": 2,
+   "down": 2,
+   "flat": 0,
+   "top": [
+    [
+     "Goods-producing",
+     21000
+    ],
+    [
+     "Total private",
+     6000
+    ],
+    [
+     "Private service-providing",
+     -15000
+    ],
+    [
+     "Service-providing",
+     -27000
+    ]
+   ],
+   "bottom": [
+    [
+     "Service-providing",
+     -27000
+    ],
+    [
+     "Private service-providing",
+     -15000
+    ],
+    [
+     "Total private",
+     6000
+    ],
+    [
+     "Goods-producing",
+     21000
+    ]
+   ]
+  },
+  "2": {
+   "n": 11,
+   "with_data": 11,
+   "up": 5,
+   "down": 4,
+   "flat": 2,
+   "top": [
+    [
+     "Private education and health services",
+     24000
+    ],
+    [
+     "Professional and business services",
+     17000
+    ],
+    [
+     "Manufacturing",
+     13000
+    ],
+    [
+     "Construction",
+     8000
+    ],
+    [
+     "Information",
+     1000
+    ]
+   ],
+   "bottom": [
+    [
+     "Leisure and hospitality",
+     -31000
+    ],
+    [
+     "Trade, transportation, and utilities",
+     -21000
+    ],
+    [
+     "Government",
+     -12000
+    ],
+    [
+     "Financial activities",
+     -5000
+    ],
+    [
+     "Mining and logging",
+     0
+    ]
+   ]
+  },
+  "3": {
+   "n": 19,
+   "with_data": 19,
+   "up": 5,
+   "down": 14,
+   "flat": 0,
+   "top": [
+    [
+     "Health care and social assistance",
+     24500
+    ],
+    [
+     "Professional, scientific, and technical services",
+     14700
+    ],
+    [
+     "Durable goods",
+     14000
+    ],
+    [
+     "Administrative and support and waste management and remediation services",
+     3100
+    ],
+    [
+     "Real estate and rental and leasing",
+     300
+    ]
+   ],
+   "bottom": [
+    [
+     "Accommodation and food services",
+     -26300
+    ],
+    [
+     "Transportation and warehousing",
+     -12600
+    ],
+    [
+     "Federal",
+     -7000
+    ],
+    [
+     "Retail trade",
+     -5700
+    ],
+    [
+     "Finance and insurance",
+     -5700
+    ]
+   ]
+  },
+  "4": {
+   "n": 82,
+   "with_data": 82,
+   "up": 41,
+   "down": 40,
+   "flat": 1,
+   "top": [
+    [
+     "General merchandise retailers",
+     10300
+    ],
+    [
+     "Nonresidential specialty trade contractors",
+     8800
+    ],
+    [
+     "Hospitals",
+     7800
+    ],
+    [
+     "Social assistance",
+     7500
+    ],
+    [
+     "Nursing and residential care facilities",
+     6600
+    ]
+   ],
+   "bottom": [
+    [
+     "Couriers and messengers",
+     -21900
+    ],
+    [
+     "Food services and drinking places",
+     -21600
+    ],
+    [
+     "Sporting goods, hobby, musical instrument, book, and miscellaneous retailers",
+     -16900
+    ],
+    [
+     "Credit intermediation and related activities",
+     -6000
+    ],
+    [
+     "Food and beverage retailers",
+     -4800
+    ]
+   ]
+  },
+  "5": {
+   "n": 248,
+   "with_data": 53,
+   "up": 29,
+   "down": 21,
+   "flat": 3,
+   "top": [
+    [
+     "Employment services",
+     11000
+    ],
+    [
+     "Individual and family services",
+     8200
+    ],
+    [
+     "Architectural, engineering, and related services",
+     6700
+    ],
+    [
+     "Department stores",
+     6700
+    ],
+    [
+     "Electronics and appliance retailers",
+     4600
+    ]
+   ],
+   "bottom": [
+    [
+     "Services to buildings and dwellings",
+     -7200
+    ],
+    [
+     "Activities related to credit intermediation",
+     -4400
+    ],
+    [
+     "Other professional, scientific, and technical services",
+     -3600
+    ],
+    [
+     "Other motor vehicle dealers",
+     -2300
+    ],
+    [
+     "Business support services",
+     -1900
+    ]
+   ]
+  }
+ },
+ "flagged": [
+  {
+   "code": "43492000",
+   "name": "Couriers and messengers",
+   "level": 4,
+   "composite": false,
+   "change": -21900,
+   "z": -3.78,
+   "p": 0.08,
+   "tier": "unusual",
+   "typical": 1100
+  },
+  {
+   "code": "42459000",
+   "name": "Sporting goods, hobby, musical instrument, book, and miscellaneous retailers",
+   "level": 4,
+   "composite": false,
+   "change": -16900,
+   "z": -3.15,
+   "p": 0.033,
+   "tier": "unusual",
+   "typical": -100
+  },
+  {
+   "code": "65621400",
+   "name": "Outpatient care centers",
+   "level": 5,
+   "composite": false,
+   "change": -1700,
+   "z": -2.28,
+   "p": 0.066,
+   "tier": "unusual",
+   "typical": 2700
+  },
+  {
+   "code": "55522300",
+   "name": "Activities related to credit intermediation",
+   "level": 5,
+   "composite": false,
+   "change": -4400,
+   "z": -2.18,
+   "p": 0.075,
+   "tier": "unusual",
+   "typical": -200
+  },
+  {
+   "code": "60541900",
+   "name": "Other professional, scientific, and technical services",
+   "level": 5,
+   "composite": false,
+   "change": -3600,
+   "z": -2.11,
+   "p": 0.08,
+   "tier": "unusual",
+   "typical": 1400
+  },
+  {
+   "code": "70000000",
+   "name": "Leisure and hospitality",
+   "level": 2,
+   "composite": false,
+   "change": -31000,
+   "z": -2.06,
+   "p": 0.085,
+   "tier": "unusual",
+   "typical": 27000
+  },
+  {
+   "code": "43483000",
+   "name": "Water transportation",
+   "level": 4,
+   "composite": false,
+   "change": 1300,
+   "z": 2.19,
+   "p": 0.066,
+   "tier": "unusual",
+   "typical": 0
+  }
+ ],
+ "flagged_up": 1,
+ "flagged_down": 6,
+ "flagged_anomaly_tier": 0,
+ "history_months": 137,
+ "history_median_up": 6.0,
+ "history_median_down": 6.0,
+ "history_last12": [
+  {
+   "month": "2025-11",
+   "up": 3,
+   "down": 17
+  },
+  {
+   "month": "2025-12",
+   "up": 4,
+   "down": 9
+  },
+  {
+   "month": "2026-01",
+   "up": 12,
+   "down": 22
+  },
+  {
+   "month": "2026-02",
+   "up": 3,
+   "down": 25
+  },
+  {
+   "month": "2026-03",
+   "up": 11,
+   "down": 12
+  },
+  {
+   "month": "2026-04",
+   "up": 8,
+   "down": 5
+  },
+  {
+   "month": "2026-05",
+   "up": 2,
+   "down": 8
+  },
+  {
+   "month": "2026-06",
+   "up": 2,
+   "down": 11
+  },
+  {
+   "month": "2026-07",
+   "up": 3,
+   "down": 11
+  },
+  {
+   "month": "2026-08",
+   "up": 7,
+   "down": 6
+  },
+  {
+   "month": "2026-09",
+   "up": 2,
+   "down": 6
+  },
+  {
+   "month": "2026-10",
+   "up": 5,
+   "down": 5
+  }
+ ]
+}

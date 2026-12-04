@@ -27,9 +27,9 @@ from a sample of businesses and government agencies, not counts (sample size:
 https://www.bls.gov/web/empsit/cesfaq.htm). The annual benchmark ties levels to
 unemployment-insurance tax records (QCEW). In the first release of a month,
 BLS publishes the headline aggregates and the larger industries but not most
-detailed industries. Those follow a month later. On November 6, 2026, 175 of
-842 series had October 2026 values. At display level 5, 53 of 240 industries
-did.
+detailed industries. Those follow a month later. On December 4, 2026, 175 of
+842 series had November 2026 values. At display level 5, 53 of 240 industries
+did (the page's count).
 
 **Changes over time.** Industry codes follow NAICS 2022. BLS reconstructs
 history when it reclassifies, so a series is consistent within the current
@@ -48,8 +48,10 @@ fills them in.
 **Revisions.** Each month is estimated three times: the first release, then
 revised in each of the next two releases. Every February, the annual benchmark
 also revises about the last two years of levels (and the seasonal factors
-further back). Today's release revised August 2026 from +133,000 to +186,000
-and September 2026 from +29,000 to +60,000 (total nonfarm, monthly change).
+further back). The December 4, 2026 release revised September 2026 from
++60,000 to +3,000 and October 2026 from +165,000 to +144,000 (total nonfarm,
+monthly change), a combined -78,000. The earlier values come from the
+explorer build of November 6, 2026 (`dist/index.html` at commit e7cf8b6).
 
 **Units and rounding.** Thousands of jobs, published to one decimal (the
 nearest hundred jobs). Monthly changes are differences of two levels, so each
@@ -59,7 +61,7 @@ carries rounding of up to plus or minus 100 jobs.
 - Each series is seasonally adjusted on its own, so children don't add up
   exactly to their parent in the SA data. The test
   `test_dropping_composites_stops_the_double_count` allows 1,000 jobs. On
-  November 6, 2026, Motor vehicles and parts was off by 1,300 for September
+  December 4, 2026, Motor vehicles and parts was off by 1,600 for October
   2026 and the test fails.
 - Restaurants and other eating places can move far more than its parent, food
   services. The gap is in the seasonal adjustment; unadjusted, the parts add
@@ -94,11 +96,22 @@ For an industry's change over horizon h (1 month in the social copy):
 - Source of truth: `anomaly()` in `src/nfp_treemap/static/treemap.js`, with
   constants in `src/nfp_treemap/config.py`.
 
-**Counting unusual increases across months (social copy, November 6, 2026).**
+**Counting unusual moves across months (social copy, December 4, 2026).**
 Score every month from January 2013 to October 2026 for the 175 series that
-have October 2026 values, leaving out months whose change touches the
-pandemic span. Count unusual-tier increases per month and compare October
-with the median of the earlier months.
+have November 2026 values, leaving out months whose change touches the
+pandemic span. Count unusual-tier items (unusual or anomaly) per month, gains
+and losses separately, and compare November with the median of the earlier
+months. Code: `tools/november_2026_numbers.py`, scoring through
+`src/nfp_treemap/anomaly.py`, a port of `anomaly()` checked against the page by
+`tests/test_anomaly_port.py`.
 
 **Breadth.** The share of industries at a display level, composites left out,
-whose one-month change is above zero.
+whose one-month change is above zero. For history, count level 3 industries
+adding jobs in each month from January 2013 to October 2026, leaving out
+months from March 2020 through July 2022 (any change touching the pandemic
+span).
+
+**Months with a drop.** The count of months whose total nonfarm change, in
+the current vintage, is below zero. "8 of the last 23 months" covers January
+2025 to November 2026. "2013 through 2024, leaving out the pandemic" uses the
+same exclusion as breadth.
