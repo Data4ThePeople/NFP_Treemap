@@ -1,0 +1,11 @@
+{
+  "title": "Only 4 of the last 12 months clearly added jobs",
+  "caption": "Monthly change in U.S. nonfarm payroll jobs, with the BLS 90% range of plus or minus 122,000. September is the first estimate.",
+  "source": "BLS Current Employment Statistics, seasonally adjusted, as of October 2, 2026; BLS technical note",
+  "source_ids": [],
+  "alt": "Dot chart of the monthly change in U.S. nonfarm payroll jobs from October 2025 to September 2026, each with a bar showing the BLS 90% range of plus or minus 122,000. Only four months, January, March, April and August, have a range that is all gains. In October and February the whole range is losses, and in the other six it crosses zero. September shows +29,000, with a range from -93,000 to +151,000.",
+  "width": "column",
+  "data_through": "2026-09-30",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/NFP_Treemap"
+}

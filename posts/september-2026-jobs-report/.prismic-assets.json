@@ -40,5 +40,26 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/6pT3Bpi0STOHTjZS_september-2026-jobs-report-hero-1680x1080.png?auto=format,compress",
     "stamp": "1893972:1791192446"
+  },
+  "images/v2/01-margin-of-error.png": {
+    "id": "rD8MLqxq0XAEo8UD",
+    "width": 1600,
+    "height": 1200,
+    "url": "https://images.prismic.io/data4thepeople/rD8MLqxq0XAEo8UD_01-margin-of-error.png?auto=format,compress",
+    "stamp": "103428:1798485004"
+  },
+  "images/v2/03-pay.png": {
+    "id": "eaoUMs3cgXnkRFnv",
+    "width": 1600,
+    "height": 900,
+    "url": "https://images.prismic.io/data4thepeople/eaoUMs3cgXnkRFnv_03-pay.png?auto=format,compress",
+    "stamp": "86482:1798485004"
+  },
+  "images/v2/05-health-care-growth-and-pay.png": {
+    "id": "tCqd9d6WlpVjR00c",
+    "width": 1600,
+    "height": 1400,
+    "url": "https://images.prismic.io/data4thepeople/tCqd9d6WlpVjR00c_05-health-care-growth-and-pay.png?auto=format,compress",
+    "stamp": "206606:1798485004"
   }
 }

@@ -1,0 +1,11 @@
+{
+  "title": "August's top two gainers pay about half what others pay",
+  "caption": "Average annual pay per job in 2025.",
+  "source": "BLS Quarterly Census of Employment and Wages, 2025",
+  "source_ids": [],
+  "alt": "Bar chart of average annual pay per job in 2025. Food services and drinking places, $28,503. Local government education, $62,024. The two industries combined, $41,777. All other industries, $84,226.",
+  "width": "column",
+  "data_through": "2025-12-31",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/NFP_Treemap"
+}

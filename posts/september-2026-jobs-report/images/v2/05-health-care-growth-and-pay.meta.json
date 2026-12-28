@@ -1,0 +1,11 @@
+{
+  "title": "Health care's biggest job gains and what they pay",
+  "caption": "Jobs added, August 2023 to August 2026, in the largest health care and social assistance industries. The U.S. average pay across all industries was $78,720.",
+  "source": "BLS Current Employment Statistics, seasonally adjusted, as of October 2, 2026; BLS Quarterly Census of Employment and Wages, 2025, private employers",
+  "source_ids": [],
+  "alt": "Bar chart of jobs added from August 2023 to August 2026 in the largest health care and social assistance industries, with 2025 average pay. Services for the elderly and persons with disabilities added 660,200 jobs and pays $29,017. General hospitals added 417,300 ($86,861). Home health care added 262,100 ($41,910). Offices of physicians added 148,100 ($115,556).",
+  "width": "column",
+  "data_through": "2026-08-31",
+  "cadence": "monthly",
+  "method_link": "https://github.com/Data4ThePeople/NFP_Treemap"
+}
