@@ -4,7 +4,7 @@ meta_title: "Nonfarm Payrolls by Industry: Which Months Are Unusual"
 subtitle: Drill into US nonfarm payrolls by industry, from the headline number down to six-digit detail, and see which months are unusual for the industry rather than merely large.
 slug: nonfarm-payrolls-by-industry
 date: 2026-09-04
-updated: 2026-10-02
+updated: 2026-12-04
 updated_time: 11:00:00-04:00
 description: Free interactive treemap of US nonfarm payrolls by industry that scores every move against the industry's own history, so you can tell a signal from a noisy month.
 keywords: nonfarm payrolls by industry, jobs report anomaly, is this jobs number unusual, payroll data revisions, jobs by industry, BLS employment data, Current Employment Statistics, CES data visualization, payroll employment treemap, which industries added jobs, employment change by industry, NAICS employment data, jobs report by sector, interactive jobs data, seasonally adjusted employment, BLS jobs data drill down
@@ -396,7 +396,7 @@ Yes. It is a single self-contained page built to be framed. It detects that it i
 
 ::: spacer 5px
 
-The full pipeline is public, including the fetch, the hierarchy derivation, the NAICS parser, the anomaly scoring and the test suite that covers them: [github.com/Data4ThePeople/NFP_Treemap](https://github.com/Data4ThePeople/NFP_Treemap).
+The full pipeline is public, including the fetch, the hierarchy derivation, the NAICS parser, the anomaly scoring and the test suite that covers them: [see the project on GitHub](https://github.com/Data4ThePeople/NFP_Treemap).
 
 ## Sources
 
