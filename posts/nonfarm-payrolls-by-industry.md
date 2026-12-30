@@ -43,7 +43,11 @@ That is why we built this tool. It is the map and the high-beam headlamp you nee
 
 <iframe src="https://data4thepeople.github.io/NFP_Treemap/dist/index.html" title="U.S. Jobs Data Explorer: nonfarm payroll employment change by industry" width="100%" height="780" style="border:0" loading="lazy"></iframe>
 
+::: spacer 40px
+
 ## How to explore payroll data by industry
+
+::: spacer 5px
 
 ### How to read a tile
 
@@ -160,6 +164,8 @@ other person opens the same industry, at the same level, over the same horizon.
 It is also how to cite a specific view.
 
 ## How we built it from BLS payroll data
+
+::: spacer 5px
 
 ### Every number comes from the BLS API
 
@@ -312,6 +318,8 @@ That is what makes the chart straightforward to embed, export and read offline.
 
 ## What nonfarm payroll data cannot tell you
 
+::: spacer 5px
+
 It counts payroll jobs, not people. CES asks employers how many people are on their payrolls, so somebody with two jobs is counted twice and the self-employed are not counted at all. The unemployment rate comes from the household survey, called the CPS, which is a different survey with a different frame. We built [a separate tool](https://www.data4thepeople.com/p/beyond-the-unemployment-rate/) for that one.
 
 It is national. CES publishes state and metropolitan detail, and this visualization does not use it.
@@ -321,6 +329,8 @@ It is seasonally adjusted throughout, which is the right basis for comparing one
 An anomaly score is not a verdict. It says a move is large relative to the industry's own history, not that it is meaningful, causal or permanent. A strike, a hurricane, a benchmark revision and a genuine turning point can all produce the same score. It tells you where to look, not what you will find.
 
 ## Frequently asked questions
+
+::: spacer 5px
 
 ### How do you know if a jobs number is unusual?
 
@@ -384,9 +394,13 @@ Yes. It is a single self-contained page built to be framed. It detects that it i
 
 ## The code behind this chart
 
+::: spacer 5px
+
 The full pipeline is public, including the fetch, the hierarchy derivation, the NAICS parser, the anomaly scoring and the test suite that covers them: [github.com/Data4ThePeople/NFP_Treemap](https://github.com/Data4ThePeople/NFP_Treemap).
 
 ## Sources
+
+::: spacer 5px
 
 - [US Bureau of Labor Statistics, Current Employment Statistics](https://www.bls.gov/ces/). All employees, seasonally adjusted, in thousands, retrieved through the BLS Public Data API v2. 842 series, 401,515 monthly observations, January 1939 through the current release.
 - [BLS Employment Situation news release](https://www.bls.gov/news.release/empsit.toc.htm), the monthly release this visualization tracks.

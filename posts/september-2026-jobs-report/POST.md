@@ -34,11 +34,15 @@ But we can’t lose grasp of what’s actually true. If we do, we have no founda
 
 ## Where the jobs data is still useful
 
+::: spacer 5px
+
 So, is the nonfarm payroll data completely useless? Not at all. It becomes a much more helpful gauge of the U.S. job market when you go past the headline. Use months that have already been revised, not the first estimate. Look at which industries added the jobs, not just how many. And check what those jobs pay.
 
 Today, we’re going to do just that with August’s revised numbers and the last three years of job growth.
 
 ## Our first video tutorial
+
+::: spacer 5px
 
 But before we do, we’re super excited to announce that we finally figured out how to systematically create tutorial videos for our data visualizations. Here’s a quick 45-second video for our [U.S. Jobs Data Explorer](https://www.data4thepeople.com/p/nonfarm-payrolls-by-industry). Make sure to bookmark and subscribe to our new [YouTube page](https://www.youtube.com/@Data4ThePeople) to get alerts when we drop new visualization tutorials.
 
@@ -49,6 +53,8 @@ But before we do, we’re super excited to announce that we finally figured out 
 OK, now onto the analysis.
 
 ## How depth changes our perception
+
+::: spacer 5px
 
 What if we told you that in August, the U.S. added 133,000 jobs in one month, and over the past 12 months we added 543,000 jobs? You may think – wow, August was a strong month!
 
@@ -70,11 +76,15 @@ With this additional information, now what’s your assessment of August’s job
 
 ## Where the narrative goes wrong
 
+::: spacer 5px
+
 This is an illustration of the problem we face going forward. The media fixated on one number, fed to it by the government. If you read the BLS’s release, it’s completely factual. No commentary. Nothing wrong with that. But then the media takes this 30,000-foot snapshot and creates a story around it. And therein lies the problem. Now, suddenly, rather than a number with little context and a margin of error wide enough to drive a Mack truck through, we have a hot job market. The narrative catches, and people who should know better (investors, even policymakers) can jump on the bandwagon.
 
 What if we took just a few more minutes to study the data, realizing that the two industries adding the most jobs (assuming the latest survey data can be trusted) pay about half of what everyone else earns? It’s inconvenient because now we have a more nuanced and complex narrative that doesn't lend itself to a clickbait title. But people can deal with complexity. We deserve a more complete assessment.
 
 ## Three years of job growth
+
+::: spacer 5px
 
 Let’s break down the narrative even further, looking at all the job growth over the past three years. Over the past three years through August 2026, the U.S. has added 2.75 million jobs – 2.26 million of these jobs were added in Health care and social assistance. So, [82% of all jobs added in this country](https://www.data4thepeople.com/p/giants-walk-among-us) have been in Health care and social assistance, despite this industry only comprising 15% of all jobs.
 
@@ -89,6 +99,8 @@ But what jobs within Health care and social assistance drove this growth? It’s
 *Jobs added, August 2023 to August 2026, in the largest health care and social assistance industries. The U.S. average pay across all industries was $78,720. Sources: BLS Current Employment Statistics, seasonally adjusted, as of October 2, 2026; BLS Quarterly Census of Employment and Wages, 2025, private employers.*
 
 ## The real picture
+
+::: spacer 5px
 
 So, here’s the real picture as we see it. Outside of health care, America is not adding many jobs and hasn’t been for some time. Even the “good” revised month we recently got loses almost all its luster with a quick check of what those industries pay. Meanwhile, in health care many of the jobs we are adding are some of the lowest paying jobs in the industry, and, in our view, less likely to drive broad discretionary consumer spending that we may expect from “strong” job growth.
 
